@@ -40,3 +40,4 @@ Team Cayley의 프로젝트는 데이터 분석 능력을 기르고 데이터를
 
 ***
 
+https://kangyunghun.github.io/try2/#slide=7[https://kangyunghun.github.io/try2/#slide=7](https://kangyunghun.github.io/try2/#slide=7)
