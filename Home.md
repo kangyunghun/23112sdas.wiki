@@ -1,5 +1,5 @@
 ## 135 팀 명단 및 소감
-
+***
 ### 김가인(중앙대학교 문헌정보학과)
 
 코로나 19 관련 데이터를 오랜 시간동안 살펴보며, 데이터를 효과적으로 전달하는 방법에 대해 조금이나마 알게 된 시간이었다. 더욱 더 깊은 분석을 통해, 다시 한 번 코로나19 데이터를 정리해보는 시간을 가졌으면 하는 아쉬움이 든다.
@@ -50,5 +50,6 @@ Team Cayley의 프로젝트는 데이터 분석 능력을 기르고 데이터를
 
 
 ***
+# 코로나 19 공공데이터 API 활용 가이드
 
 https://kangyunghun.github.io/try2/#slide=7[https://kangyunghun.github.io/try2/#slide=7](https://kangyunghun.github.io/try2/#slide=7)
