@@ -50,6 +50,4 @@ Team Cayley의 프로젝트는 데이터 분석 능력을 기르고 데이터를
 
 
 ***
-# 코로나 19 공공데이터 API 활용 가이드
-
-https://kangyunghun.github.io/try2/#slide=7[https://kangyunghun.github.io/try2/#slide=7](https://kangyunghun.github.io/try2/#slide=1)
+[코로나 19 공공데이터 API 활용 가이드](https://kangyunghun.github.io/try2/#slide=1)
